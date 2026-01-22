@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AJIO Automation Suite">
+
+    <test name="AJIO Test">
+        <classes>
+            <class name="tests.AjioTest"/>
+        </classes>
+    </test>
+
+</suite>
